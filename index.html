@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Munduri Devi Sri | CA Finance & Accounting Professional</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --navy: #0B1D3A;
+      --navy-mid: #132848;
+      --gold: #C9962B;
+      --gold-light: #E8B84B;
+      --gold-pale: #F5E6C3;
+      --offwhite: #F7F5F0;
+      --grey-light: #E8E4DC;
+      --grey-mid: #B8B2A8;
+      --sage: #7A9E87;
+      --text-dark: #1A2B3C;
+      --text-body: #3C4A5A;
+      --text-light: #6B7A8D;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--offwhite);
+      color: var(--text-body);
+      overflow-x: hidden;
+    }
+
+    /* ── LEDGER LINE MOTIF ── */
+    .ledger-bg {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ledger-bg::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -10%;
+      width: 120%;
+      height: 100%;
+      background: repeating-linear-gradient(-8deg,
+          transparent,
+          transparent 48px,
+          rgba(201, 150, 43, 0.06) 48px,
+          rgba(201, 150, 43, 0.06) 50px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(11, 29, 58, 0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201, 150, 43, 0.25);
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+
+    .nav-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: var(--gold);
+      letter-spacing: 0.02em;
+      text-decoration: none;
+    }
+
+    .nav-brand span {
+      color: #fff;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.75);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: 0.45rem 1.1rem;
+      border-radius: 4px;
+      font-weight: 600 !important;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold-light) !important;
+      transform: translateY(-1px);
+    }
+
+    /* hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .hamburger span {
+      width: 24px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: 0.3s;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 68px;
+      left: 0;
+      right: 0;
+      background: var(--navy);
+      padding: 1.5rem 5%;
+      z-index: 999;
+      border-bottom: 1px solid rgba(201, 150, 43, 0.2);
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: block;
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--gold);
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      padding: 110px 5% 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 55%;
+      height: 100%;
+      background: radial-gradient(ellipse at 80% 50%, rgba(201, 150, 43, 0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      display: inline-block;
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      color: #fff;
+      line-height: 1.18;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold);
+      display: block;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.7;
+      margin: 1.4rem 0 2.2rem;
+      max-width: 440px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 0.85rem 2rem;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(201, 150, 43, 0.3);
+    }
+
+    .btn-outline {
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      color: #fff;
+      padding: 0.85rem 2rem;
+      border-radius: 4px;
+      font-weight: 500;
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: border-color 0.2s, background 0.2s, transform 0.15s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background: rgba(201, 150, 43, 0.08);
+      transform: translateY(-2px);
+    }
+
+    /* stats */
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 2.8rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .stat-item {}
+
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.5);
+      margin-top: 0.2rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* hero visual */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-card-main {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(201, 150, 43, 0.2);
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      width: 100%;
+      max-width: 360px;
+      backdrop-filter: blur(8px);
+      position: relative;
+    }
+
+    .avatar-ring {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 2.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.2rem;
+      background: linear-gradient(135deg, rgba(201, 150, 43, 0.2), rgba(201, 150, 43, 0.05));
+      font-size: 2.2rem;
+      color: var(--gold);
+    }
+
+    .hero-card-name {
+      font-family: 'Playfair Display', serif;
+      color: #fff;
+      font-size: 1.15rem;
+      text-align: center;
+      margin-bottom: 0.3rem;
+    }
+
+    .hero-card-title {
+      color: var(--gold);
+      font-size: 0.75rem;
+      text-align: center;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.6rem;
+    }
+
+    .badge-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .badge-item {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 8px;
+      padding: 0.6rem 0.9rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .badge-icon {
+      color: var(--gold);
+      font-size: 0.85rem;
+      width: 18px;
+      text-align: center;
+    }
+
+    .badge-text {
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 0.8rem;
+    }
+
+    .floating-tag {
+      position: absolute;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 0.4rem 0.9rem;
+      border-radius: 20px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      box-shadow: 0 4px 16px rgba(201, 150, 43, 0.4);
+      animation: floatTag 3s ease-in-out infinite;
+    }
+
+    .tag-1 {
+      top: -18px;
+      right: 20px;
+      animation-delay: 0s;
+    }
+
+    .tag-2 {
+      bottom: 30px;
+      left: -20px;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes floatTag {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    /* ── SECTION COMMONS ── */
+    section {
+      padding: 90px 5%;
+    }
+
+    .section-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-eyebrow {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.9rem, 3vw, 2.8rem);
+      color: var(--text-dark);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .section-title span {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .section-lead {
+      color: var(--text-light);
+      line-height: 1.75;
+      margin-top: 1rem;
+      max-width: 560px;
+      font-size: 0.95rem;
+    }
+
+    .divider {
+      width: 48px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      margin: 1.4rem 0;
+      border-radius: 2px;
+    }
+
+    /* ── ABOUT ── */
+    .about-section {
+      background: #fff;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-img-wrap {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      border-radius: 16px;
+      aspect-ratio: 4/5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-img-wrap::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 60%;
+      height: 60%;
+      background: radial-gradient(ellipse at 80% 80%, rgba(201, 150, 43, 0.25) 0%, transparent 70%);
+    }
+
+    .about-icon-center {
+      font-size: 5rem;
+      color: rgba(201, 150, 43, 0.3);
+      position: relative;
+      z-index: 1;
+    }
+
+    .about-corner-tag {
+      position: absolute;
+      bottom: -16px;
+      left: -16px;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 1rem 1.4rem;
+      border-radius: 12px;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(201, 150, 43, 0.35);
+    }
+
+    .about-corner-tag .big {
+      font-size: 1.8rem;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .about-corner-tag .small {
+      font-size: 0.7rem;
+      letter-spacing: 0.05em;
+      margin-top: 0.1rem;
+    }
+
+    .about-text p {
+      color: var(--text-body);
+      line-height: 1.8;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.8rem;
+    }
+
+    .highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      padding: 0.8rem;
+      border-radius: 8px;
+      background: var(--offwhite);
+      border-left: 3px solid var(--gold);
+    }
+
+    .highlight-item i {
+      color: var(--gold);
+      margin-top: 2px;
+      font-size: 0.85rem;
+    }
+
+    .highlight-item span {
+      font-size: 0.82rem;
+      color: var(--text-body);
+      font-weight: 500;
+    }
+
+    /* ── SERVICES ── */
+    .services-section {
+      background: var(--offwhite);
+    }
+
+    .services-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+    }
+
+    .service-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.8rem 1.5rem;
+      border: 1px solid var(--grey-light);
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.09);
+      border-color: var(--gold-pale);
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .svc-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--gold-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.1rem;
+      transition: background 0.25s;
+    }
+
+    .service-card:hover .svc-icon {
+      background: var(--gold);
+    }
+
+    .svc-icon i {
+      color: var(--gold);
+      font-size: 1.1rem;
+      transition: color 0.25s;
+    }
+
+    .service-card:hover .svc-icon i {
+      color: #fff;
+    }
+
+    .svc-title {
+      font-weight: 600;
+      color: var(--text-dark);
+      font-size: 0.92rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .svc-desc {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      line-height: 1.65;
+    }
+
+    /* ── SKILLS ── */
+    .skills-section {
+      background: var(--navy);
+    }
+
+    .skills-section .section-title {
+      color: #fff;
+    }
+
+    .skills-section .section-lead {
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .skill-group {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(201, 150, 43, 0.15);
+      border-radius: 14px;
+      padding: 2rem 1.8rem;
+    }
+
+    .skill-group-title {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .skill-group-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: rgba(201, 150, 43, 0.2);
+    }
+
+    .skill-bar-item {
+      margin-bottom: 1.2rem;
+    }
+
+    .skill-bar-label {
+      display: flex;
+      justify-content: space-between;
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 0.82rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .skill-bar-label span:last-child {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .skill-bar-track {
+      height: 5px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .skill-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      border-radius: 3px;
+      width: 0;
+      transition: width 1s ease 0.3s;
+    }
+
+    .software-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.5rem;
+    }
+
+    .sw-tag {
+      background: rgba(201, 150, 43, 0.12);
+      border: 1px solid rgba(201, 150, 43, 0.25);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 0.4rem 0.85rem;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      transition: background 0.2s;
+      cursor: default;
+    }
+
+    .sw-tag:hover {
+      background: rgba(201, 150, 43, 0.25);
+    }
+
+    /* ── PROJECTS ── */
+    .projects-section {
+      background: #fff;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+      margin-top: 3rem;
+    }
+
+    .project-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--grey-light);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.10);
+    }
+
+    .project-top {
+      padding: 2rem;
+      position: relative;
+      min-height: 160px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .project-top.c1 {
+      background: linear-gradient(135deg, #0B1D3A 0%, #1a3a5c 100%);
+    }
+
+    .project-top.c2 {
+      background: linear-gradient(135deg, #1a3322 0%, #2d5c3f 100%);
+    }
+
+    .project-top.c3 {
+      background: linear-gradient(135deg, #2a1a0a 0%, #5c3a1a 100%);
+    }
+
+    .project-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.07);
+      position: absolute;
+      top: 1rem;
+      right: 1.2rem;
+      line-height: 1;
+    }
+
+    .project-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.75);
+      padding: 0.25rem 0.7rem;
+      border-radius: 20px;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.6rem;
+    }
+
+    .project-title-card {
+      font-family: 'Playfair Display', serif;
+      color: #fff;
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .project-body {
+      padding: 1.6rem 2rem;
+      background: #fff;
+    }
+
+    .project-points {
+      list-style: none;
+    }
+
+    .project-points li {
+      font-size: 0.82rem;
+      color: var(--text-body);
+      padding: 0.45rem 0;
+      border-bottom: 1px solid var(--grey-light);
+      display: flex;
+      gap: 0.6rem;
+      align-items: flex-start;
+    }
+
+    .project-points li:last-child {
+      border-bottom: none;
+    }
+
+    .project-points li::before {
+      content: '→';
+      color: var(--gold);
+      font-size: 0.75rem;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    .project-tools {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .tool-tag {
+      background: var(--offwhite);
+      color: var(--text-light);
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      font-size: 0.7rem;
+      font-weight: 500;
+    }
+
+    /* ── CERTIFICATIONS ── */
+    .certs-section {
+      background: var(--offwhite);
+    }
+
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+      margin-top: 3rem;
+    }
+
+    .cert-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      border: 1px solid var(--grey-light);
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+
+    .cert-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold-pale);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.07);
+    }
+
+    .cert-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1rem;
+      font-size: 1.4rem;
+      color: var(--gold);
+    }
+
+    .cert-name {
+      font-weight: 600;
+      color: var(--text-dark);
+      font-size: 0.88rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .cert-body {
+      font-size: 0.75rem;
+      color: var(--text-light);
+      line-height: 1.55;
+    }
+
+    /* ── WHY HIRE ── */
+    .why-section {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-section .section-title {
+      color: #fff;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.4rem;
+      margin-top: 3rem;
+    }
+
+    .why-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(201, 150, 43, 0.15);
+      border-radius: 14px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      transition: background 0.25s, border-color 0.25s, transform 0.25s;
+    }
+
+    .why-card:hover {
+      background: rgba(201, 150, 43, 0.08);
+      border-color: rgba(201, 150, 43, 0.35);
+      transform: translateY(-4px);
+    }
+
+    .why-icon {
+      font-size: 1.8rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .why-title {
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .why-desc {
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 0.8rem;
+      line-height: 1.65;
+    }
+
+    /* ── CONTACT ── */
+    .contact-section {
+      background: #fff;
+    }
+
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .contact-info-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: var(--text-dark);
+      margin-bottom: 0.8rem;
+    }
+
+    .contact-desc {
+      color: var(--text-light);
+      font-size: 0.9rem;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .contact-link-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.2rem;
+      border-radius: 12px;
+      border: 1px solid var(--grey-light);
+      text-decoration: none;
+      color: var(--text-body);
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+
+    .contact-link-item:hover {
+      border-color: var(--gold);
+      transform: translateX(4px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    .contact-link-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .ci-email {
+      background: #fce4ec;
+      color: #c62828;
+    }
+
+    .ci-whatsapp {
+      background: #e8f5e9;
+      color: #2e7d32;
+    }
+
+    .ci-linkedin {
+      background: #e3f2fd;
+      color: #1565c0;
+    }
+
+    .ci-instagram {
+      background: #fce4ec;
+      color: #ad1457;
+    }
+
+    .contact-link-text .cl-label {
+      font-size: 0.7rem;
+      color: var(--text-light);
+      margin-bottom: 0.1rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .contact-link-text .cl-val {
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    /* freelance platforms */
+    .platforms-box {
+      background: var(--offwhite);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-top: 2rem;
+    }
+
+    .platforms-title {
+      font-weight: 600;
+      color: var(--text-dark);
+      font-size: 0.88rem;
+      margin-bottom: 1rem;
+    }
+
+    .platform-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .platform-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #fff;
+      border: 1px solid var(--grey-light);
+      color: var(--text-body);
+      padding: 0.45rem 0.9rem;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .platform-tag:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .tagline-box {
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      border-radius: 16px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+    }
+
+    .tagline-box p {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    .tagline-box p span {
+      color: var(--gold);
+    }
+
+    .availability-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(122, 158, 135, 0.2);
+      border: 1px solid var(--sage);
+      color: var(--sage);
+      padding: 0.5rem 1.1rem;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .availability-badge::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sage);
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.3;
+      }
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      padding: 2rem 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-top: 1px solid rgba(201, 150, 43, 0.15);
+    }
+
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      color: var(--gold);
+      font-size: 1rem;
+    }
+
+    .footer-copy {
+      color: rgba(255, 255, 255, 0.35);
+      font-size: 0.78rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.2rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.4);
+      font-size: 0.8rem;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    /* ── SCROLL TO TOP ── */
+    #scrollTop {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 900;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--navy);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      box-shadow: 0 4px 16px rgba(201, 150, 43, 0.4);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s, transform 0.2s;
+    }
+
+    #scrollTop.visible {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    #scrollTop:hover {
+      transform: translateY(-3px);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1100px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .certs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 900px) {
+
+      .hero-inner,
+      .about-grid,
+      .contact-inner {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .hero-card-main {
+        max-width: 300px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .skills-grid,
+      .projects-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 600px) {
+      section {
+        padding: 60px 5%;
+      }
+
+      .services-grid,
+      .skills-grid,
+      .projects-grid,
+      .certs-grid,
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 2.1rem;
+      }
+
+      .about-highlights {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ── ANIMATIONS ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
+    .about-img-wrap {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+  border-radius: 16px;
+  aspect-ratio: 4/5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ADD this new rule */
+.about-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border-radius: 16px;
+}
+.avatar-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-brand">MDS <span>Finance</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#services" onclick="toggleMenu()">Services</a>
+    <a href="#skills" onclick="toggleMenu()">Skills</a>
+    <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="#certifications" onclick="toggleMenu()">Certifications</a>
+    <a href="#contact" onclick="toggleMenu()">Hire Me</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero ledger-bg" id="home">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">CA Intermediate · Finance Professional</div>
+        <h1>
+          Munduri<br>
+          <em>Devi Sri</em>
+        </h1>
+        <p class="hero-subtitle">
+          Reliable accounting, taxation, and financial compliance services for startups, small businesses, and growing
+          enterprises — delivered with precision and professionalism.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn-primary"><i class="fas fa-briefcase"></i> View Services</a>
+          <a href="#contact" class="btn-outline"><i class="fas fa-paper-plane"></i> Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">CA</div>
+            <div class="stat-label">Intermediate Qualified</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">14+</div>
+            <div class="stat-label">Services Offered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Compliance Focus</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-main">
+          <div class="floating-tag tag-1">✦ GST Expert</div>
+          <div class="floating-tag tag-2">📊 ITR Filing</div>
+          <div class="avatar-ring">
+            <img src="https://res.cloudinary.com/divvthkh8/image/upload/v1782274795/devi_qy6j9q.jpg" alt="Munduri Devi Sri"></div>
+          <div class="hero-card-name">Munduri Devi Sri</div>
+          <div class="hero-card-title">CA Inter · B.Com Graduate</div>
+          <div class="badge-list">
+            <div class="badge-item">
+              <i class="fas fa-check-circle badge-icon"></i>
+              <span class="badge-text">GST & Income Tax Filing</span>
+            </div>
+            <div class="badge-item">
+              <i class="fas fa-book badge-icon"></i>
+              <span class="badge-text">Bookkeeping & Tally Prime</span>
+            </div>
+            <div class="badge-item">
+              <i class="fas fa-file-invoice badge-icon"></i>
+              <span class="badge-text">Financial Reporting & Analysis</span>
+            </div>
+            <div class="badge-item">
+              <i class="fas fa-building badge-icon"></i>
+              <span class="badge-text">Virtual Accountant Services</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-wrap">
+            <img src="https://res.cloudinary.com/divvthkh8/image/upload/v1782274795/devi_qy6j9q.jpg" alt="Munduri Devi Sri - CA Finance Professional">
+          </div>
+          <div class="about-corner-tag">
+            <div class="big">CA</div>
+            <div class="small">INTER QUALIFIED</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-eyebrow reveal">About Me</div>
+          <h2 class="section-title reveal reveal-delay-1">Finance Professional <span>with Purpose</span></h2>
+          <div class="divider reveal reveal-delay-2"></div>
+          <p class="reveal reveal-delay-2">
+            I'm <strong>Munduri Devi Sri</strong>, a CA Intermediate qualified finance professional with a strong
+            academic foundation in accounting, taxation, and financial management. My journey through the CA curriculum
+            and degree has equipped me with both theoretical knowledge and practical skills that businesses need.
+          </p>
+          <p class="reveal reveal-delay-3">
+            I specialize in helping startups and small businesses stay financially organized and fully compliant with
+            Indian tax laws — GST, Income Tax, TDS, and beyond. My approach is detail-oriented, deadline-driven, and
+            always client-first.
+          </p>
+          <div class="about-highlights reveal reveal-delay-3">
+            <div class="highlight-item"><i class="fas fa-graduation-cap"></i><span>CA Intermediate Cleared</span></div>
+            <div class="highlight-item"><i class="fas fa-university"></i><span>B.Com Degree Graduate</span></div>
+            <div class="highlight-item"><i class="fas fa-file-alt"></i><span>GST & Income Tax Expert</span></div>
+            <div class="highlight-item"><i class="fas fa-chart-line"></i><span>Financial Analysis & Modeling</span>
+            </div>
+            <div class="highlight-item"><i class="fas fa-laptop"></i><span>Tally, Excel & QuickBooks</span></div>
+            <div class="highlight-item"><i class="fas fa-handshake"></i><span>Startup & SME Friendly</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services-section" id="services">
+    <div class="section-inner">
+      <div class="services-header">
+        <div>
+          <div class="section-eyebrow reveal">What I Offer</div>
+          <h2 class="section-title reveal reveal-delay-1">Professional <span>Services</span></h2>
+          <p class="section-lead reveal reveal-delay-2">End-to-end finance, accounting, and tax compliance services
+            tailored for Indian businesses.</p>
+        </div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-book-open"></i></div>
+          <div class="svc-title">Bookkeeping</div>
+          <div class="svc-desc">Systematic recording of daily financial transactions — sales, purchases, receipts, and
+            payments.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="svc-icon"><i class="fas fa-percent"></i></div>
+          <div class="svc-title">GST Return Filing</div>
+          <div class="svc-desc">GSTR-1, GSTR-3B, and annual return preparation with reconciliation and compliance
+            management.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="svc-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+          <div class="svc-title">ITR Filing</div>
+          <div class="svc-desc">Income Tax Return preparation and filing for individuals, freelancers, and businesses
+            (ITR-1 to ITR-6).</div>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="svc-icon"><i class="fas fa-hand-holding-usd"></i></div>
+          <div class="svc-title">TDS Compliance</div>
+          <div class="svc-desc">TDS calculation, deduction, deposit, and return filing (Form 24Q, 26Q) with timely
+            TRACES reconciliation.</div>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-exchange-alt"></i></div>
+          <div class="svc-title">Bank Reconciliation</div>
+          <div class="svc-desc">Monthly reconciliation of bank statements with ledger records to ensure accuracy and
+            detect discrepancies.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="svc-icon"><i class="fas fa-users"></i></div>
+          <div class="svc-title">Payroll Management</div>
+          <div class="svc-desc">Salary calculation, payslip generation, PF/ESI deductions, and compliance filing for
+            employee payroll.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="svc-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="svc-title">Financial Reporting</div>
+          <div class="svc-desc">Preparation of Balance Sheet, P&L Statement, Cash Flow, and MIS Reports as per
+            accounting standards.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="svc-icon"><i class="fas fa-table"></i></div>
+          <div class="svc-title">Excel & Financial Modeling</div>
+          <div class="svc-desc">Dynamic Excel dashboards, MIS automation, budget models, and financial projections using
+            advanced Excel.</div>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-receipt"></i></div>
+          <div class="svc-title">Accounts Payable & Receivable</div>
+          <div class="svc-desc">Tracking invoices, aging reports, vendor payments, and customer collections for healthy
+            cash flow.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="svc-icon"><i class="fas fa-laptop-code"></i></div>
+          <div class="svc-title">Virtual Accountant</div>
+          <div class="svc-desc">Full-service remote accounting support — your dedicated virtual finance team without the
+            overhead.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="svc-icon"><i class="fas fa-building"></i></div>
+          <div class="svc-title">Business Registration</div>
+          <div class="svc-desc">GST registration, MSME registration, company incorporation assistance for new
+            businesses.</div>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="svc-icon"><i class="fas fa-search-dollar"></i></div>
+          <div class="svc-title">Audit Support</div>
+          <div class="svc-desc">Documentation preparation, voucher verification, and query resolution support during
+            statutory audits.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section ledger-bg" id="skills">
+    <div class="section-inner">
+      <div class="section-eyebrow reveal">My Expertise</div>
+      <h2 class="section-title reveal reveal-delay-1">Skills & <span style="color:var(--gold)">Proficiency</span></h2>
+      <p class="section-lead reveal reveal-delay-2">A blend of accounting fundamentals, tax expertise, and
+        industry-standard software skills.</p>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <div class="skill-group-title"><i class="fas fa-calculator"></i> Accounting</div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Journal Entries & Ledger</span><span>95%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Trial Balance & Final Accounts</span><span>90%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Bank Reconciliation</span><span>92%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="92"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Financial Statements</span><span>88%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-delay-1">
+          <div class="skill-group-title"><i class="fas fa-landmark"></i> Taxation</div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>GST Returns (GSTR-1/3B)</span><span>90%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Income Tax & ITR Filing</span><span>88%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>TDS Filing & Compliance</span><span>85%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Tax Planning & Advisory</span><span>80%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-delay-2">
+          <div class="skill-group-title"><i class="fas fa-desktop"></i> Software</div>
+          <div class="software-tags" style="margin-bottom:1.2rem">
+            <span class="sw-tag">Tally Prime</span>
+            <span class="sw-tag">MS Excel</span>
+            <span class="sw-tag">QuickBooks</span>
+            <span class="sw-tag">Zoho Books</span>
+            <span class="sw-tag">Google Sheets</span>
+            <span class="sw-tag">TRACES Portal</span>
+            <span class="sw-tag">GST Portal</span>
+            <span class="sw-tag">MCA Portal</span>
+            <span class="sw-tag">MS Word</span>
+            <span class="sw-tag">Power BI (Basic)</span>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Tally Prime</span><span>90%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-label"><span>Advanced Excel</span><span>88%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects-section" id="projects">
+    <div class="section-inner">
+      <div class="section-eyebrow reveal">Portfolio</div>
+      <h2 class="section-title reveal reveal-delay-1">Sample <span>Projects</span></h2>
+      <p class="section-lead reveal reveal-delay-2">Practical demonstrations of the accounting, tax, and financial
+        analysis work I deliver for clients.</p>
+      <div class="projects-grid" style="margin-top:3rem">
+
+        <div class="project-card reveal">
+          <div class="project-top c1">
+            <div class="project-num">01</div>
+            <span class="project-badge">Bookkeeping</span>
+            <div class="project-title-card">Small Business Bookkeeping System</div>
+          </div>
+          <div class="project-body">
+            <ul class="project-points">
+              <li>Maintained complete sales & purchase records in Tally Prime</li>
+              <li>Prepared monthly Profit & Loss statements with variance analysis</li>
+              <li>Reconciled bank statements against ledger — zero discrepancies</li>
+              <li>Set up accounts payable/receivable tracking with aging reports</li>
+            </ul>
+            <div class="project-tools">
+              <span class="tool-tag">Tally Prime</span>
+              <span class="tool-tag">Excel</span>
+              <span class="tool-tag">Zoho Books</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-top c2">
+            <div class="project-num">02</div>
+            <span class="project-badge">GST Compliance</span>
+            <div class="project-title-card">GST Compliance Management System</div>
+          </div>
+          <div class="project-body">
+            <ul class="project-points">
+              <li>Prepared GST working sheets for monthly GSTR-1 & GSTR-3B filing</li>
+              <li>Performed purchase reconciliation with GSTR-2B mismatches resolved</li>
+              <li>Generated automated GST return reports with liability computation</li>
+              <li>Maintained digital records for GST audit readiness</li>
+            </ul>
+            <div class="project-tools">
+              <span class="tool-tag">GST Portal</span>
+              <span class="tool-tag">Excel</span>
+              <span class="tool-tag">Tally</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-top c3">
+            <div class="project-num">03</div>
+            <span class="project-badge">Financial Analysis</span>
+            <div class="project-title-card">Financial Analysis Dashboard (Excel)</div>
+          </div>
+          <div class="project-body">
+            <ul class="project-points">
+              <li>Built interactive Excel MIS dashboard with pivot tables & charts</li>
+              <li>Analyzed monthly revenue, expenses, and EBITDA trends</li>
+              <li>Created budget vs actuals tracker with conditional formatting</li>
+              <li>Delivered visual insights enabling data-driven business decisions</li>
+            </ul>
+            <div class="project-tools">
+              <span class="tool-tag">Advanced Excel</span>
+              <span class="tool-tag">Pivot Tables</span>
+              <span class="tool-tag">VBA Macros</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="certs-section" id="certifications">
+    <div class="section-inner">
+      <div class="section-eyebrow reveal">Credentials</div>
+      <h2 class="section-title reveal reveal-delay-1">Certifications & <span>Qualifications</span></h2>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-award"></i></div>
+          <div class="cert-name">CA Intermediate</div>
+          <div class="cert-body">Institute of Chartered Accountants of India (ICAI) — Both groups cleared with
+            comprehensive knowledge of accounting, law, and taxation.</div>
+        </div>
+        <div class="cert-card reveal reveal-delay-1">
+          <div class="cert-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="cert-name">B.Com / BBA Degree</div>
+          <div class="cert-body">Graduate degree in Commerce / Business Administration with specialization in
+            accounting, finance, and business management.</div>
+        </div>
+        <div class="cert-card reveal reveal-delay-2">
+          <div class="cert-icon"><i class="fas fa-file-contract"></i></div>
+          <div class="cert-name">GST Practitioner</div>
+          <div class="cert-body">In-depth knowledge of GST law, returns, reconciliation, and compliance through
+            structured training and practical experience.</div>
+        </div>
+        <div class="cert-card reveal reveal-delay-3">
+          <div class="cert-icon"><i class="fas fa-table"></i></div>
+          <div class="cert-name">Advanced Excel</div>
+          <div class="cert-body">Proficiency in VLOOKUP, Pivot Tables, Financial Modeling, Dashboard creation, and
+            automation with macros & formulas.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY HIRE ME -->
+  <section class="why-section ledger-bg" id="why">
+    <div class="section-inner">
+      <div style="text-align:center; max-width:550px; margin:0 auto 3rem">
+        <div class="section-eyebrow reveal" style="justify-content:center">Why Choose Me</div>
+        <h2 class="section-title reveal reveal-delay-1" style="color:#fff">Your <span>Trusted Finance</span> Partner
+        </h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+          <div class="why-title">Strong Accounting Foundation</div>
+          <div class="why-desc">CA Intermediate background ensures every task is handled with professional-grade
+            accuracy and standard compliance.</div>
+        </div>
+        <div class="why-card reveal reveal-delay-1">
+          <div class="why-icon"><i class="fas fa-map-marked-alt"></i></div>
+          <div class="why-title">Indian Taxation Expert</div>
+          <div class="why-desc">Deep knowledge of GST, TDS, Income Tax, and Indian compliance requirements — no
+            confusion, no delays.</div>
+        </div>
+        <div class="why-card reveal reveal-delay-2">
+          <div class="why-icon"><i class="fas fa-clock"></i></div>
+          <div class="why-title">Timely Delivery</div>
+          <div class="why-desc">Deadlines are sacred in finance. I maintain strict timelines for returns, reports, and
+            all deliverables.</div>
+        </div>
+        <div class="why-card reveal reveal-delay-3">
+          <div class="why-icon"><i class="fas fa-search"></i></div>
+          <div class="why-title">Detail-Oriented</div>
+          <div class="why-desc">Numbers don't lie — and neither does my work. Every entry, reconciliation, and report is
+            reviewed meticulously.</div>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon"><i class="fas fa-comments"></i></div>
+          <div class="why-title">Clear Communication</div>
+          <div class="why-desc">Finance jargon translated into plain language. You always know what's happening with
+            your finances.</div>
+        </div>
+        <div class="why-card reveal reveal-delay-1">
+          <div class="why-icon"><i class="fas fa-rupee-sign"></i></div>
+          <div class="why-title">Cost-Effective</div>
+          <div class="why-desc">Professional CA-level services at freelancer-friendly rates — ideal for startups and
+            growing SMEs.</div>
+        </div>
+        <div class="why-card reveal reveal-delay-2">
+          <div class="why-icon"><i class="fas fa-lock"></i></div>
+          <div class="why-title">Data Confidentiality</div>
+          <div class="why-desc">All financial data handled with strict confidentiality and professional integrity. Your
+            books, your trust.</div>
+        </div>
+        <div class="why-card reveal reveal-delay-3">
+          <div class="why-icon"><i class="fas fa-sync-alt"></i></div>
+          <div class="why-title">Long-Term Support</div>
+          <div class="why-desc">Not just a one-time filer — I build lasting partnerships to support your business as it
+            grows.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="section-inner">
+      <div class="contact-inner">
+        <div>
+          <div class="section-eyebrow reveal">Get In Touch</div>
+          <h2 class="section-title reveal reveal-delay-1">Let's Work <span>Together</span></h2>
+          <div class="divider reveal reveal-delay-2"></div>
+          <p class="contact-desc reveal reveal-delay-2">
+            Whether you need monthly bookkeeping, GST filing, ITR submission, or a full virtual accountant — I'm ready
+            to help your business stay compliant and financially healthy. Reach out today for a free consultation.
+          </p>
+
+          <div class="contact-links reveal reveal-delay-3">
+            <!-- REPLACE THE href VALUES BELOW WITH YOUR FRIEND'S REAL LINKS -->
+            <a href="mailto:devisrimunduri@gmail.com" class="contact-link-item">
+              <div class="contact-link-icon ci-email"><i class="fas fa-envelope"></i></div>
+              <div class="contact-link-text">
+                <div class="cl-label">Email</div>
+                <div class="cl-val">devisrimunduri@gmail.com</div>
+              </div>
+              <i class="fas fa-arrow-right" style="margin-left:auto;color:var(--text-light);font-size:0.8rem"></i>
+            </a>
+
+            <a href="https://wa.me/917993830773" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon ci-whatsapp"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-link-text">
+                <div class="cl-label">WhatsApp</div>
+                <div class="cl-val">+91 79938 30773</div>
+              </div>
+              <i class="fas fa-arrow-right" style="margin-left:auto;color:var(--text-light);font-size:0.8rem"></i>
+            </a>
+
+            <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon ci-linkedin"><i class="fab fa-linkedin-in"></i></div>
+              <div class="contact-link-text">
+                <div class="cl-label">LinkedIn</div>
+                <div class="cl-val">linkedin.com/in/munduri-devi-sri</div>
+              </div>
+              <i class="fas fa-arrow-right" style="margin-left:auto;color:var(--text-light);font-size:0.8rem"></i>
+            </a>
+
+            <a href="https://instagram.com/@vanaja__munduri" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon ci-instagram"><i class="fab fa-instagram"></i></div>
+              <div class="contact-link-text">
+                <div class="cl-label">Instagram</div>
+                <div class="cl-val">@vanaja__munduri</div>
+              </div>
+              <i class="fas fa-arrow-right" style="margin-left:auto;color:var(--text-light);font-size:0.8rem"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-2">
+          <div class="tagline-box">
+            <p>"<span>Your Virtual Finance Partner</span> — helping businesses stay compliant and financially
+              organized."</p>
+            <div class="availability-badge">Available for Freelance Projects</div>
+          </div>
+
+          <div class="platforms-box" style="margin-top:1.5rem">
+            <div class="platforms-title">Available On Freelancing Platforms</div>
+            <div class="platform-tags">
+              <a href="https://www.upwork.com" target="_blank" class="platform-tag"><i
+                  class="fas fa-external-link-alt"></i> Upwork</a>
+              <a href="https://www.fiverr.com" target="_blank" class="platform-tag"><i
+                  class="fas fa-external-link-alt"></i> Fiverr</a>
+              <a href="https://www.freelancer.com" target="_blank" class="platform-tag"><i
+                  class="fas fa-external-link-alt"></i> Freelancer.com</a>
+              <a href="https://www.truelancer.com" target="_blank" class="platform-tag"><i
+                  class="fas fa-external-link-alt"></i> Truelancer</a>
+              <a href="https://www.workchest.com" target="_blank" class="platform-tag"><i
+                  class="fas fa-external-link-alt"></i> WorkChest</a>
+            </div>
+          </div>
+
+          <div style="margin-top:1.5rem; background:var(--offwhite); border-radius:16px; padding:1.8rem;">
+            <div style="font-weight:600;color:var(--text-dark);font-size:0.88rem;margin-bottom:1rem;">📍 Location &
+              Availability</div>
+            <div style="display:flex;flex-direction:column;gap:0.6rem">
+              <div style="display:flex;gap:0.6rem;font-size:0.83rem;color:var(--text-body)"><i
+                  class="fas fa-map-marker-alt" style="color:var(--gold);width:16px;margin-top:2px"></i> Andhra Pradesh,
+                India</div>
+              <div style="display:flex;gap:0.6rem;font-size:0.83rem;color:var(--text-body)"><i class="fas fa-globe"
+                  style="color:var(--gold);width:16px;margin-top:2px"></i> Available for Remote / Online Work</div>
+              <div style="display:flex;gap:0.6rem;font-size:0.83rem;color:var(--text-body)"><i class="fas fa-rupee-sign"
+                  style="color:var(--gold);width:16px;margin-top:2px"></i> Accepts INR & International Payments</div>
+              <div style="display:flex;gap:0.6rem;font-size:0.83rem;color:var(--text-body)"><i class="fas fa-language"
+                  style="color:var(--gold);width:16px;margin-top:2px"></i> English · Telugu · Hindi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand">Munduri Devi Sri</div>
+    <div class="footer-copy">© 2026 Munduri Devi Sri. CA Intermediate | Finance & Accounting Professional.</div>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+    // Mobile menu
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Skill bars animate on scroll
+    const barObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+            bar.style.width = bar.dataset.width + '%';
+          });
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.skill-group').forEach(el => barObserver.observe(el));
+
+    // Scroll to top button
+    const scrollBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      scrollBtn.classList.toggle('visible', window.scrollY > 400);
+    });
+
+    // Smooth nav active states
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 100) current = s.id;
+      });
+      navLinks.forEach(a => {
+        a.style.color = a.getAttribute('href') === `#${current}` ? 'var(--gold)' : '';
+      });
+    });
+  </script>
+</body>
+
+</html>
